@@ -1,6 +1,6 @@
 # Milestone 3 · Learning-Based Vision (Labs 10–11)
 
-[← all labs](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 From nearest neighbours to linear classifiers, MLPs, CNNs and transfer learning on CIFAR-10 and
 `tf_flowers`, with the diagnosis (overfitting, learning rate, confusion) done at each step.
@@ -17,7 +17,9 @@ From nearest neighbours to linear classifiers, MLPs, CNNs and transfer learning 
 Both labs need TensorFlow; a GPU (e.g. Google Colab) makes Lab 11 practical.
 
 ```bash
-pip install tensorflow tensorflow-datasets scikit-learn matplotlib jupyter
+git clone https://github.com/vanoxide/cv-lab-milestone-3-learning-vision
+cd cv-lab-milestone-3-learning-vision
+pip install -r requirements.txt
 jupyter notebook
 ```
 

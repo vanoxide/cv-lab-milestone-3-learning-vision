@@ -1,0 +1,5 @@
+tensorflow==2.20.0
+tensorflow-datasets==4.9.10
+scikit-learn==1.8.0
+matplotlib==3.10.8
+jupyter==1.1.1
